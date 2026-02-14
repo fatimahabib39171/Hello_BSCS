@@ -1,7 +1,5 @@
 ## Screenshots
 
-### Splash Screen
+![Main Screen](screenshots/Capture.png)
 
-![Splash Screen](screenshots/splash_screen.png)
-
-![Login Screen](screenshots/login_screen.png)
+![Icon Screen](screenshots/icon.png)
