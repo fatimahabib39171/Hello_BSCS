@@ -1,5 +1,5 @@
 ## Screenshots
 
-![Main Screen](screenshots/Capture.png)
+![Main Screen](screenshorts/Capture.png)
 
-![Icon Screen](screenshots/icon.png)
+![Icon Screen](screenshorts/icon.png)
